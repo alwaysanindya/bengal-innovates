@@ -8,7 +8,7 @@ const ENTITY = ['Private Limited', 'LLP', 'Partnership', 'Proprietorship', 'Not 
 const TRACK = ['Track A: IIT Kharagpur deep-tech'];
 // Last date to apply: 31 January 2027, end of day in India.
 const CLOSES = Date.parse('2027-01-31T23:59:59+05:30');
-const LAYER = ['AI applications', 'AI models', 'AI infrastructure', 'AI chips and EDA'];
+const LAYER = ['AI applications', 'AI models', 'AI infrastructure', 'AI chips and EDA', 'AI-based medical imaging platforms'];
 const STAGE = ['Idea with early work', 'Proof of concept', 'Working prototype', 'Pilot with users', 'Early revenue'];
 const IIT = ['Yes, student', 'Yes, alumnus', 'Yes, faculty or staff', 'No'];
 const RELOC = ['Yes', 'Yes, part of the team', 'Not sure yet'];

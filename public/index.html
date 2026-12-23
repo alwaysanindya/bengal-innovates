@@ -5,154 +5,118 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bengal Innovates · IIT Kharagpur</title>
 <meta name="description" content="Bengal Innovates is an IIT Kharagpur Platinum Jubilee initiative for startups and MSMEs working on AI, in collaboration with the Government of West Bengal. Up to ten ventures, backed from the IIT Kharagpur Research Park, Kolkata.">
-<meta name="theme-color" content="#0B1535">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314275E'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23E3A51F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%238FB0FF'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#052B4F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23052B4F'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23C2500F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%23F3B48A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/main.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="/"><i></i><span><span data-i18n="brand.a">Bengal</span> <b data-i18n="brand.b">Innovates</b></span></a>
-  <nav class="nav" aria-label="Sections">
-    <a href="#tracks" data-i18n="nav.tracks">Tracks</a>
-    <a href="#faq" data-i18n="nav.faq">FAQ</a>
-    <a href="#contact" data-i18n="nav.contact">Contact</a>
-  </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
-    <button type="button" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
-    <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
-  </div>
+  <a class="brand" href="/"><span data-i18n="brand.a">Bengal</span> <span data-i18n="brand.b">Innovates</span></a>
+  <label class="lang-pick" for="lang"><span data-i18n="ll">Choose your language</span>
+    <select id="lang" data-lang-select><option value="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="hi" lang="hi">हिन्दी</option></select>
+  </label>
   <a class="btn small" href="/apply" data-i18n="cta.apply">Apply now</a>
 </div></header>
 
 <main id="main">
 <section class="hero"><div class="wrap">
   <div>
-    <p class="kicker rise" data-i18n="eyebrow">IIT Kharagpur Platinum Jubilee Initiative</p>
-    <h1 class="rise d1"><span class="w" data-i18n="brand.a" style="color:#fff">Bengal</span> <span data-i18n="brand.b">Innovates</span></h1>
-    <p class="tagline rise d1" data-i18n="tagline">An AI-Empowered Resurgent Bengal</p>
-    <p class="sub rise d2" data-i18n="sub">A programme for startups and MSMEs working on AI. In its first cycle it will select up to ten ventures and back them from the IIT Kharagpur Research Park, Kolkata. Teams at any stage of work, from early prototype to pilot, can apply.</p>
-    <div class="cta rise d2">
-      <a class="btn gold" href="/apply" data-i18n="cta.apply">Apply now</a>
-      <a class="btn onnavy" href="#tracks" data-i18n="cta.learn">See the track</a>
+    <p class="pj" data-i18n="eyebrow">IIT Kharagpur Platinum Jubilee Initiative</p>
+    <h1><span data-i18n="brand.a">Bengal</span> <span data-i18n="brand.b">Innovates</span></h1>
+    <p class="tagline" data-i18n="tagline">An AI-Empowered Resurgent Bengal</p>
+    <p class="sub" data-i18n="sub2">A programme for startups and MSMEs working on AI, from early prototype to pilot, backed from the IIT Kharagpur Research Park, Kolkata.</p>
+    <div class="cta">
+      <a class="btn" href="/apply" data-i18n="cta.apply">Apply now</a>
+      <a class="btn light" href="#tracks" data-i18n="see2">See the tracks</a>
     </div>
   </div>
-  <aside class="stackcard rise d2">
-    <p class="label" data-i18n="hero.stack">The AI stack, Track A</p>
-    <ol>
-      <li><span data-i18n="layer4">AI applications</span><small data-i18n="layer4d">MedTech, industry, agentic workflows</small></li>
-      <li><span data-i18n="layer3">AI models</span><small data-i18n="layer3d">Bangla, multilingual, domain models</small></li>
-      <li><span data-i18n="layer2">AI infrastructure</span><small data-i18n="layer2d">Inference, data centres, edge</small></li>
-      <li><span data-i18n="layer1">AI chips and EDA</span><small data-i18n="layer1d">Low-power inference, chip design</small></li>
-    </ol>
-    <dl class="dates">
-      <div><dt data-i18n="closesA">Last date to apply</dt><dd data-i18n="dateA">31 January 2027</dd></div>
-    </dl>
-  </aside>
+  <div class="box">
+    <h2 data-i18n="dom.h">Five AI domains</h2>
+    <ul class="dom">
+      <li><b data-i18n="layer4">AI applications</b><span data-i18n="layer4d">MedTech, industry, agentic workflows</span></li>
+      <li><b data-i18n="layer3">AI models</b><span data-i18n="layer3d">Bangla, multilingual, domain models</span></li>
+      <li><b data-i18n="layer2">AI infrastructure</b><span data-i18n="layer2d">Inference, data centres, edge</span></li>
+      <li><b data-i18n="layer1">AI chips and EDA</b><span data-i18n="layer1d">Low-power inference, chip design</span></li>
+      <li><b data-i18n="layer5">AI-based medical imaging platforms</b><span data-i18n="layer5d">MRI, X-ray, CT, ultrasound</span></li>
+    </ul>
+  </div>
 </div></section>
 
 <section class="s" id="programme"><div class="wrap">
-  <div class="head">
-    <p class="kicker" data-i18n="about.k">The programme</p>
-    <h2 data-i18n="about.h">Ten AI ventures, built from Kolkata</h2>
-    <p data-i18n="about.p">Bengal Innovates is an IIT Kharagpur Platinum Jubilee initiative, run by the Jyoti Chatterjee School of Digital Engineering, Applied AI and ML in collaboration with the Government of West Bengal.</p>
-  </div>
+  <h2 data-i18n="about.h">Ten AI ventures, built from Kolkata</h2>
   <div class="stats">
-    <div><b data-i18n="n10">10</b><span data-i18n="stat1">ventures in the first cycle, at most</span></div>
-    <div><b data-i18n="n1">1</b><span data-i18n="stat4">incubation year at the IIT Kharagpur Research Park, Kolkata</span></div>
+    <div><b data-i18n="n10">10</b><span data-i18n="stat1b">ventures in the first cohort, at most</span></div>
+    <div><b data-i18n="n1y">1 year</b><span data-i18n="stat4b">of incubation at the IIT Kharagpur Research Park, Kolkata</span></div>
+    <div><b><time datetime="2027-01-31" data-i18n="dateS">31 Jan 2027</time></b><span data-i18n="last">last date to apply</span></div>
   </div>
 </div></section>
 
-<section class="s alt" id="tracks"><div class="wrap">
-  <div class="head">
-    <p class="kicker" data-i18n="tracks.k">The track</p>
-    <h2 data-i18n="tracks.h">Who can apply</h2>
+<section class="s soft" id="tracks"><div class="wrap">
+  <h2 data-i18n="tracks.k2">The tracks</h2>
+  <div class="tracks">
+  <article class="box track">
+    <div class="tl"><span data-i18n="trackA">Track A</span><span class="open" data-i18n="open">Applications open</span></div>
+    <h3 data-i18n="tA.h">Deep-tech AI ventures</h3>
+    <p class="mut" data-i18n="tA.d">Ventures building core AI technology in any of the five AI domains.</p>
+    <p class="due"><span data-i18n="closesA">Last date to apply</span> <b data-i18n="dateA">31 January 2027</b></p>
+  </article>
+  <article class="box track">
+    <div class="tl"><span data-i18n="trackB">Track B</span><span class="open soon" data-i18n="soon">Coming soon</span></div>
+    <h3 data-i18n="tbh">To be announced</h3>
+    <p class="mut" data-i18n="tbd">Applications will be announced.</p>
+  </article>
   </div>
-  <div class="tracks" style="grid-template-columns:1fr">
-    <article class="track">
-      <span class="tag" data-i18n="trackA">Track A</span>
-      <h3 data-i18n="tA.h">Deep-tech AI ventures</h3>
-      <p data-i18n="tA.p">Five ventures working on core AI technology, from chips and infrastructure to Bangla and multilingual models, and applications such as MedTech and manufacturing.</p>
-      <ul class="chips">
-        <li data-i18n="layer1">AI chips and EDA</li><li data-i18n="layer2">AI infrastructure</li><li data-i18n="layer3">AI models</li><li data-i18n="layer4">AI applications</li>
-      </ul>
-      <div class="due"><span data-i18n="due">Applications close</span><b data-i18n="dateA">31 January 2027</b></div>
-    </article>
+  <div class="who">
+    <h3 data-i18n="tracks.h">Who can apply</h3>
+    <ul>
+      <li data-i18n="w1">Startups, MSMEs and teams working in one or more of the five domains</li>
+      <li data-i18n="w2">Teams that are not yet incorporated</li>
+      <li data-i18n="w3">Teams willing to have all or some of their members incubated at the Research Park in Kolkata</li>
+    </ul>
   </div>
 </div></section>
 
 <section class="s" id="benefits"><div class="wrap">
-  <div class="head">
-    <p class="kicker" data-i18n="gets.k">What you get</p>
-    <h2 data-i18n="gets.h">Backing that goes beyond a desk</h2>
-  </div>
-  <ul class="gets">
-    <li data-i18n="get1">Seed and incubation support</li>
-    <li data-i18n="get2">Help with fundraising and access to investors</li>
-    <li data-i18n="get3">Mentorship from Silicon Valley and global technology leaders</li>
-    <li data-i18n="get4">Support from the Government of West Bengal, including pilots with departments</li>
-    <li data-i18n="get5">A global unveiling at NABC 2027, California, on 2 July 2027</li>
+  <h2 data-i18n="gets.k">What you get</h2>
+  <ul class="get">
+    <li class="box" data-i18n="get1">Seed and incubation support</li>
+    <li class="box" data-i18n="get6">Technical guidance from IIT Kharagpur</li>
+    <li class="box" data-i18n="get3">Mentorship from Silicon Valley and global technology leaders</li>
+    <li class="box" data-i18n="get2">Help with fundraising and access to investors</li>
+    <li class="box" data-i18n="get4">Support from the Government of West Bengal, including pilots with departments</li>
+    <li class="box" data-i18n="get5">A global unveiling at NABC 2027, California, on 2 July 2027</li>
   </ul>
 </div></section>
 
-<section class="s alt" id="timeline"><div class="wrap">
-  <div class="head">
-    <p class="kicker" data-i18n="time.k">Timeline</p>
-    <h2 data-i18n="time.h">Key dates</h2>
-  </div>
-  <ol class="time">
-    <li><time datetime="2027-01-31" data-i18n="dateA">31 January 2027</time><span data-i18n="time.a">Last date to apply</span></li>
-    <li><time datetime="2027-07-02" data-i18n="dateN">2 July 2027</time><span data-i18n="time.n">Global unveiling at NABC 2027, California</span></li>
-  </ol>
-  <div class="head" style="margin-top:64px">
-    <p class="kicker" data-i18n="how.k">How to apply</p>
-    <h2 data-i18n="how.h">Four short steps</h2>
-  </div>
+<section class="s soft" id="how"><div class="wrap">
+  <h2 data-i18n="how.k">How to apply</h2>
   <ol class="how">
-    <li><b data-i18n="how1">Venture</b><span data-i18n="how1d">Your startup or MSME, the track and the stage of work</span></li>
+    <li><b data-i18n="how1">Venture</b><span data-i18n="how1d2">Your startup or MSME, domain and stage</span></li>
     <li><b data-i18n="how2">Team</b><span data-i18n="how2d">Lead applicant and core team members</span></li>
     <li><b data-i18n="how3">Pitch deck</b><span data-i18n="how3d">PDF or PPTX, up to 12 slides and 15 MB</span></li>
     <li><b data-i18n="how4">Review</b><span data-i18n="how4d">Check your answers and submit</span></li>
   </ol>
-  <div class="band">
-    <p><span data-i18n="band.p">Ready to apply?</span><small data-i18n="band.s">About ten minutes, in English, Bangla or Hindi.</small></p>
-    <a class="btn gold" href="/apply" data-i18n="cta.apply">Apply now</a>
-  </div>
+  <a class="btn" href="/apply" data-i18n="cta.apply">Apply now</a>
 </div></section>
 
-<section class="s" id="faq"><div class="wrap">
-  <div class="head">
-    <p class="kicker" data-i18n="faq.k">FAQ</p>
+<section class="s"><div class="wrap fc">
+  <div id="faq">
     <h2 data-i18n="faq.h">Questions applicants ask</h2>
+    <div class="faq" id="faqList"></div>
   </div>
-  <div class="faq" id="faqList"></div>
-</div></section>
-
-<section class="s alt" id="contact"><div class="wrap contact">
-  <div>
-    <p class="kicker" data-i18n="ct.k">Contact</p>
-    <h2 style="font-size:clamp(28px,4vw,40px);line-height:1.1;margin-top:12px" data-i18n="ct.h">Ask the programme team</h2>
-    <p style="color:var(--muted);font-size:17px;margin-top:12px" data-i18n="ct.p">A question about the programme, the tracks or your application? Write to us here.</p>
-    <address><b data-i18n="ct.addr1">Bengal Innovates</b><span data-i18n="ct.addr2">IIT Kharagpur Research Park, Kolkata</span></address>
+  <div class="box ct" id="contact">
+    <h2 data-i18n="ct.h2">Have a question?</h2>
+    <p><span data-i18n="ct.or">Write to us here, or email</span><br><a href="mailto:sohom@mech.iitkgp.ac.in">sohom@mech.iitkgp.ac.in</a></p>
+    <div><a class="btn" href="mailto:sohom@mech.iitkgp.ac.in" data-i18n="ctb">Write to us</a></div>
   </div>
-  <form class="card" id="contactForm" novalidate>
-    <div class="row2">
-      <div class="field"><label for="cName" data-i18n="ct.name">Your name</label><input type="text" id="cName" autocomplete="name" maxlength="120"></div>
-      <div class="field"><label for="cEmail" data-i18n="ct.email">Email</label><input type="email" id="cEmail" autocomplete="email" inputmode="email" maxlength="160"></div>
-    </div>
-    <div class="field"><label for="cMsg" data-i18n="ct.msg">Your question</label><textarea id="cMsg" maxlength="3000"></textarea></div>
-    <div class="hp" aria-hidden="true"><label>Company URL<input type="text" id="cHp" tabindex="-1" autocomplete="off"></label></div>
-    <p class="note" id="cNote" role="status" hidden></p>
-    <div><button class="btn" type="submit" id="cSend" data-i18n="ct.send">Send message</button></div>
-  </form>
 </div></section>
 </main>
 
 <footer class="foot"><div class="wrap">
-  <div style="max-width:640px"><b><span data-i18n="brand.a">Bengal</span> <span data-i18n="brand.b">Innovates</span></b><span data-i18n="foot.line">Jyoti Chatterjee School of Digital Engineering, Applied AI and ML, IIT Kharagpur · IIT Kharagpur Research Park, Kolkata · In collaboration with the Government of West Bengal</span></div>
-  <nav aria-label="Footer"><a href="/apply" data-i18n="cta.apply">Apply now</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#contact" data-i18n="nav.contact">Contact</a><a href="/admin" data-i18n="foot.team">Team sign-in</a></nav>
+  <b><span data-i18n="brand.a">Bengal</span> <span data-i18n="brand.b">Innovates</span></b>
+  <span data-i18n="ct.addr2">IIT Kharagpur Research Park, Kolkata</span>
 </div></footer>
 <script type="module" src="/assets/home.js"></script>
 </body>

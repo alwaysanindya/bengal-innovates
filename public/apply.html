@@ -5,21 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Apply · Bengal Innovates</title>
 <meta name="description" content="Application form for Bengal Innovates, an IIT Kharagpur Platinum Jubilee initiative for startups and MSMEs working on AI. Available in English, Bangla and Hindi.">
-<meta name="theme-color" content="#14275E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314275E'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23E3A51F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%238FB0FF'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#052B4F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23052B4F'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23C2500F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%23F3B48A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/main.css">
 <link rel="stylesheet" href="/assets/apply.css">
 </head>
 <body class="app">
 <a class="skip" href="#appForm">Skip to form</a>
 <header class="bar"><div class="wrap">
   <a class="brand" href="/" data-i18n-aria="nav.home" aria-label="Back to home"><span class="name"><span><span data-i18n="brand.a">Bengal</span> <b data-i18n="brand.b">Innovates</b></span><small data-i18n="eyebrow">IIT Kharagpur Platinum Jubilee Initiative</small></span></a>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
-    <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
-  </div>
+  <label class="lang-pick" for="lang"><span data-i18n="ll">Choose your language</span>
+    <select id="lang" data-lang-select><option value="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="hi" lang="hi">हिन्दी</option></select>
+  </label>
 </div></header>
 
 <div class="progress" id="progress" hidden><div class="wrap"><div class="col">
@@ -43,12 +41,13 @@
     </div>
     <div class="card"><p class="about" data-i18n="sub">A programme for startups and MSMEs working on AI. In its first cycle it will select up to ten ventures and back them from the IIT Kharagpur Research Park, Kolkata. Teams at any stage of work, from early prototype to pilot, can apply.</p></div>
     <div class="twocards" style="grid-template-columns:1fr">
-      <div class="card ta"><b data-i18n="trackA">Track A</b><p data-i18n="tA.p">Five ventures working on core AI technology, from chips and infrastructure to Bangla and multilingual models, and applications such as MedTech and manufacturing.</p></div>
+      <div class="card ta"><b data-i18n="trackA">Track A</b><p data-i18n="tA.d">Ventures building core AI technology in any of the five AI domains.</p></div>
     </div>
     <div class="card">
       <p class="label" data-i18n="gets.k">What you get</p>
       <ul class="ticks">
         <li data-i18n="get1">Seed and incubation support</li>
+        <li data-i18n="get6">Technical guidance from IIT Kharagpur</li>
         <li data-i18n="get2">Help with fundraising and access to investors</li>
         <li data-i18n="get3">Mentorship from Silicon Valley and global technology leaders</li>
         <li data-i18n="get4">Support from the Government of West Bengal, including pilots with departments</li>
@@ -91,7 +90,7 @@
 
     <div class="field"><div class="sub" data-f="track"><span class="q" id="trackQ" data-i18n="f.track">Which track are you applying to?</span>
       <div class="choices" role="radiogroup" aria-labelledby="trackQ" style="grid-template-columns:1fr">
-        <label class="choice" id="choiceA"><input type="radio" name="track" value="Track A: IIT Kharagpur deep-tech" checked><b data-i18n="trackA">Track A</b><span data-i18n="tA.h">Deep-tech AI ventures</span><small data-i18n="tA.s">Core AI technology across the four layers of the stack</small><em><span data-i18n="closes">Closes</span> <span data-i18n="dateA">31 January 2027</span></em></label>
+        <label class="choice" id="choiceA"><input type="radio" name="track" value="Track A: IIT Kharagpur deep-tech" checked><b data-i18n="trackA">Track A</b><span data-i18n="tA.h">Deep-tech AI ventures</span><small data-i18n="tA.s">Core AI technology in any of the five AI domains</small><em><span data-i18n="closes">Closes</span> <span data-i18n="dateA">31 January 2027</span></em></label>
       </div></div>
     <div class="sub inner" id="layerBlock" data-f="layer" hidden><span class="q" id="layerQ" data-i18n="f.layer">Where in the AI stack does your venture sit?</span>
       <div class="stack" role="radiogroup" aria-labelledby="layerQ">
@@ -99,6 +98,7 @@
         <label class="layer"><input type="radio" name="layer" value="AI models"><span data-i18n="layer3">AI models</span><em data-i18n="layer3d">Bangla, multilingual, domain models</em></label>
         <label class="layer"><input type="radio" name="layer" value="AI infrastructure"><span data-i18n="layer2">AI infrastructure</span><em data-i18n="layer2d">Inference, data centres, edge</em></label>
         <label class="layer"><input type="radio" name="layer" value="AI chips and EDA"><span data-i18n="layer1">AI chips and EDA</span><em data-i18n="layer1d">Low-power inference, chip design</em></label>
+        <label class="layer"><input type="radio" name="layer" value="AI-based medical imaging platforms"><span data-i18n="layer5">AI-based medical imaging platforms</span><em data-i18n="layer5d">MRI, X-ray, CT, ultrasound</em></label>
       </div></div></div>
 
     <div class="field" data-f="stage"><label for="stage" data-i18n="f.stage">Stage of work</label>

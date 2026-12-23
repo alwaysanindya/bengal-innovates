@@ -146,7 +146,7 @@ export const T = {
   'f.wb.h': ['Is any founder or core team member a resident of West Bengal?', 'প্রতিষ্ঠাতা বা মূল দলের কোনো সদস্য কি পশ্চিমবঙ্গের বাসিন্দা?', 'क्या कोई संस्थापक या कोर टीम का सदस्य पश्चिम बंगाल का निवासी है?'],
   'yes': ['Yes', 'হ্যাঁ', 'हाँ'], 'no': ['No', 'না', 'नहीं'],
   'f.track': ['Which track are you applying to?', 'আপনি কোন ট্র্যাকে আবেদন করছেন?', 'आप किस ट्रैक में आवेदन कर रहे हैं?'],
-  'tA.s': ['Core AI technology across the four layers of the stack', 'এআই স্ট্যাকের চারটি স্তরে মূল প্রযুক্তি', 'एआई स्टैक की चार परतों में मूल तकनीक'],
+  'tA.s': ['Core AI technology in any of the five AI domains', 'পাঁচটি এআই ক্ষেত্রের যে কোনওটিতে মূল এআই প্রযুক্তি', 'पाँच एआई क्षेत्रों में से किसी में मूल एआई तकनीक'],
   'tB.s': ['Work on a challenge set by a State department', 'রাজ্যের কোনো দপ্তরের নির্ধারিত চ্যালেঞ্জ নিয়ে কাজ', 'राज्य के किसी विभाग की तय चुनौती पर काम'],
   'closes': ['Closes', 'শেষ তারিখ', 'अंतिम तिथि'],
   'closed': ['Closed', 'বন্ধ হয়েছে', 'बंद हो चुका है'],
@@ -219,6 +219,38 @@ export const T = {
   'dn.p': ['Thank you. Your application to Bengal Innovates has been submitted. Please keep this reference number for any correspondence.', 'ধন্যবাদ। বেঙ্গল ইনোভেটস-এ আপনার আবেদন জমা পড়েছে। পরবর্তী যোগাযোগের জন্য এই রেফারেন্স নম্বরটি রেখে দিন।', 'धन्यवाद। बंगाल इनोवेट्स के लिए आपका आवेदन जमा हो गया है। आगे के पत्राचार के लिए यह संदर्भ संख्या सँभालकर रखें।'],
   'dn.ref': ['Reference number', 'রেফারেন্স নম্বর', 'संदर्भ संख्या'],
   'dn.copy': ['Copy', 'কপি করুন', 'कॉपी करें'], 'dn.copied': ['Copied', 'কপি হয়েছে', 'कॉपी हो गया'],
+  // ----- Dec 2026 restyle -----
+  'll': ['Choose your language', 'আপনার ভাষা বেছে নিন', 'अपनी भाषा चुनें'],
+  'dom.h': ['Five AI domains', 'পাঁচটি এআই ক্ষেত্র', 'पाँच एआई क्षेत्र'],
+  'n1y': ['1 year', '১ বছর', '1 वर्ष'],
+  'stat4b': ['of incubation at the IIT Kharagpur Research Park, Kolkata', 'কলকাতার আইআইটি খড়্গপুর রিসার্চ পার্কে ইনকিউবেশন', 'कोलकाता के आईआईटी खड़गपुर रिसर्च पार्क में इनक्यूबेशन'],
+  'dateS': ['31 Jan 2027', '৩১ জানুয়ারি ২০২৭', '31 जनवरी 2027'],
+  'last': ['last date to apply', 'আবেদনের শেষ তারিখ', 'आवेदन की अंतिम तिथि'],
+  'open': ['Applications open', 'আবেদন চলছে', 'आवेदन जारी'],
+  'tA.d': ['Ventures building core AI technology in any of the five AI domains.', 'পাঁচটি এআই ক্ষেত্রের যে কোনওটিতে মূল এআই প্রযুক্তি তৈরি করছে এমন উদ্যোগ।', 'पाँच एआई क्षेत्रों में से किसी में मूल एआई तकनीक बना रहे उद्यम।'],
+  'w1': ['Startups, MSMEs and teams working in one or more of the five domains', 'পাঁচটি ক্ষেত্রের এক বা একাধিকটিতে কাজ করা স্টার্টআপ, এমএসএমই ও দল', 'पाँच में से एक या अधिक क्षेत्रों में काम कर रहे स्टार्टअप, एमएसएमई और टीमें'],
+  'w2': ['Teams that are not yet incorporated', 'এখনও নথিভুক্ত নয় এমন দল', 'जो टीमें अभी पंजीकृत नहीं हैं'],
+  'w3': ['Teams willing to have all or some of their members incubated at the Research Park in Kolkata', 'পুরো দল বা দলের একাংশকে কলকাতার রিসার্চ পার্কে ইনকিউবেশনে রাখতে ইচ্ছুক দল', 'पूरी टीम या उसके एक हिस्से को कोलकाता के रिसर्च पार्क में इनक्यूबेट करने की इच्छुक टीमें'],
+  'get6': ['Technical guidance from IIT Kharagpur', 'আইআইটি খড়্গপুরের প্রযুক্তিগত পরামর্শ', 'आईआईटी खड़गपुर से तकनीकी मार्गदर्शन'],
+  'ct.h2': ['Have a question?', 'কোনও প্রশ্ন আছে?', 'कोई प्रश्न है?'],
+  'layer5': ['AI-based medical imaging platforms', 'এআই-ভিত্তিক মেডিক্যাল ইমেজিং প্ল্যাটফর্ম', 'एआई-आधारित मेडिकल इमेजिंग प्लेटफ़ॉर्म'],
+  'layer5d': ['MRI, X-ray, CT, ultrasound', 'এমআরআই, এক্স-রে, সিটি, আলট্রাসাউন্ড', 'एमआरआई, एक्स-रे, सीटी, अल्ट्रासाउंड'],
+  'tracks.k2': ['The tracks', 'ট্র্যাকগুলি', 'ट्रैक'],
+  'soon': ['Coming soon', 'শীঘ্রই আসছে', 'जल्द आ रहा है'],
+  'tbh': ['To be announced', 'পরে জানানো হবে', 'घोषणा बाद में'],
+  'tbd': ['Applications will be announced.', 'আবেদনের তারিখ পরে ঘোষণা করা হবে।', 'आवेदन की घोषणा बाद में की जाएगी।'],
+  'sub2': ['A programme for startups and MSMEs working on AI, from early prototype to pilot, backed from the IIT Kharagpur Research Park, Kolkata.', 'এআই নিয়ে কাজ করা স্টার্টআপ ও এমএসএমই-র জন্য একটি কর্মসূচি, প্রাথমিক প্রোটোটাইপ থেকে পাইলট পর্যন্ত, কলকাতার আইআইটি খড়্গপুর রিসার্চ পার্কের সহায়তায়।', 'एआई पर काम कर रहे स्टार्टअप और एमएसएमई के लिए एक कार्यक्रम, शुरुआती प्रोटोटाइप से पायलट तक, कोलकाता के आईआईटी खड़गपुर रिसर्च पार्क के सहयोग से।'],
+  'stat1b': ['ventures in the first cohort, at most', 'প্রথম কোহর্টে সর্বাধিক উদ্যোগ', 'पहले कोहोर्ट में अधिकतम उद्यम'],
+  'see2': ['See the tracks', 'ট্র্যাকগুলি দেখুন', 'ट्रैक देखें'],
+  'how1d2': ['Your startup or MSME, domain and stage', 'আপনার স্টার্টআপ বা এমএসএমই, ক্ষেত্র ও পর্যায়', 'आपका स्टार्टअप या एमएसएमई, क्षेत्र और चरण'],
+  'fq1': ['Do we have to move to Kolkata?', 'আমাদের কি কলকাতায় আসতে হবে?', 'क्या हमें कोलकाता आना होगा?'],
+  'fa1': ['The full team or part of it should work from the IIT Kharagpur Research Park during the incubation year. The form asks how many seats you need.', 'ইনকিউবেশনের বছরে পুরো দল বা দলের একাংশকে আইআইটি খড়্গপুর রিসার্চ পার্ক থেকে কাজ করতে হবে। কতগুলি আসন লাগবে তা ফর্মে জানাতে হবে।', 'इनक्यूबेशन वर्ष में पूरी टीम या उसके एक हिस्से को आईआईटी खड़गपुर रिसर्च पार्क से काम करना होगा। फ़ॉर्म में पूछा जाता है कि कितनी सीटें चाहिए।'],
+  'fq2': ['What should the pitch deck contain?', 'পিচ ডেকে কী থাকবে?', 'पिच डेक में क्या होना चाहिए?'],
+  'fa2': ['Problem statement, team, technology and research work, market and plan, competitive landscape, and entity and funding.', 'সমস্যার বিবরণ, দল, প্রযুক্তি ও গবেষণা, বাজার ও পরিকল্পনা, প্রতিযোগিতা, এবং সংস্থা ও তহবিল।', 'समस्या विवरण, टीम, तकनीक और शोध कार्य, बाज़ार और योजना, प्रतिस्पर्धा, तथा संस्था और फंडिंग।'],
+  'fq3': ['How do we know the application was received?', 'আবেদন জমা পড়েছে কি না কীভাবে জানব?', 'हमें कैसे पता चलेगा कि आवेदन मिल गया?'],
+  'fa3': ['A reference number appears on screen as soon as you submit. Keep it for any correspondence.', 'জমা দিলেই স্ক্রিনে একটি রেফারেন্স নম্বর দেখা যাবে। যোগাযোগের জন্য সেটি রেখে দিন।', 'जमा करते ही स्क्रीन पर एक संदर्भ संख्या दिखेगी। पत्राचार के लिए इसे सँभालकर रखें।'],
+  'ctb': ['Write to us', 'আমাদের লিখুন', 'हमें लिखें'],
+  'ct.or': ['Write to us here, or email', 'এখানে লিখুন, অথবা ইমেল করুন', 'हमें यहाँ लिखें, या ईमेल करें'],
 };
 
 const IDX = { en: 0, bn: 1, hi: 2 };
@@ -240,6 +272,7 @@ export function setLang(l, save = true) {
   document.documentElement.lang = l;
   if (save) { try { localStorage.setItem(KEY, l); } catch (e) { /* private mode */ } }
   document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  document.querySelectorAll('select[data-lang-select]').forEach((s) => { s.value = l; });
   applyI18n();
   listeners.forEach((fn) => fn(l));
 }
@@ -248,5 +281,6 @@ export function initI18n() {
   let l = new URLSearchParams(location.search).get('lang');
   if (!(l in IDX)) { try { l = localStorage.getItem(KEY); } catch (e) { l = null; } }
   document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  document.querySelectorAll('select[data-lang-select]').forEach((s) => s.addEventListener('change', () => setLang(s.value)));
   setLang(l in IDX ? l : 'en', false);
 }
