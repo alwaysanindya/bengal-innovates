@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Team console · Bengal Innovates</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314275E'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23E3A51F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%238FB0FF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/admin.css">
+</head>
+<body class="adm">
+
+<div class="login" id="loginView" hidden>
+  <form class="card" id="loginForm">
+    <a class="brand" href="/"><i></i><span>Bengal <b>Innovates</b></span></a>
+    <h1>Team console</h1>
+    <p class="s">For the programme team. Applicants do not need an account.</p>
+    <div class="field"><label for="lu">Username</label><input type="text" id="lu" autocomplete="username" autocapitalize="none" required></div>
+    <div class="field"><label for="lp">Password</label><input type="password" id="lp" autocomplete="current-password" required></div>
+    <p class="note bad" id="loginNote" role="alert" hidden></p>
+    <button class="btn" type="submit" id="loginBtn">Sign in</button>
+    <button class="link" type="button" id="forgotLink" style="align-self:center">Forgot password?</button>
+  </form>
+  <form class="card" id="resetForm" hidden>
+    <a class="brand" href="/"><i></i><span>Bengal <b>Innovates</b></span></a>
+    <h1>Reset password</h1>
+    <div id="reset1" style="display:flex;flex-direction:column;gap:18px">
+      <p class="s">Enter your username or the email address on your account. We will email a 6-digit code to that address.</p>
+      <div class="field"><label for="rId">Username or email</label><input type="text" id="rId" autocomplete="username" autocapitalize="none"></div>
+    </div>
+    <div id="reset2" style="display:flex;flex-direction:column;gap:18px" hidden>
+      <p class="s">If that account has an email address on file, a code has been sent to it. The code is valid for 10 minutes.</p>
+      <div class="field"><label for="rCode">6-digit code</label><input type="text" id="rCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>
+      <div class="field"><label for="rPass">New password</label><input type="password" id="rPass" autocomplete="new-password" minlength="10"><span class="hint">At least 10 characters.</span></div>
+    </div>
+    <p class="note bad" id="resetNote" role="alert" hidden></p>
+    <button class="btn" type="submit" id="resetBtn">Send code</button>
+    <button class="link" type="button" id="resetBack" style="align-self:center">Back to sign in</button>
+  </form>
+</div>
+
+<div id="appView" hidden>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><i></i><span>Bengal <b>Innovates</b></span></a>
+    <div class="who"><b id="whoName"></b><span class="role" id="whoRole"></span></div>
+    <button class="btn onnavy small" id="logout" type="button">Sign out</button>
+  </div></header>
+
+  <div class="shell">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="apps" aria-selected="true">Applications <span class="count" id="cApps">0</span></button>
+      <button role="tab" data-tab="short" aria-selected="false">Shortlisted <span class="count" id="cShort">0</span></button>
+      <button role="tab" data-tab="msgs" aria-selected="false">Helpdesk messages <span class="count" id="cMsgs">0</span></button>
+      <button role="tab" data-tab="users" aria-selected="false" id="tabUsers" hidden>Team accounts</button>
+      <button role="tab" data-tab="log" aria-selected="false" id="tabLog" hidden>Activity log</button>
+      <button role="tab" data-tab="me" aria-selected="false">My account</button>
+    </div>
+
+    <section id="p-apps">
+      <div class="kpis" id="kpis"></div>
+      <div class="tools">
+        <input type="search" id="q" placeholder="Search name, reference, lead, city" aria-label="Search applications">
+        <select id="fTrack" aria-label="Track"><option value="">All tracks</option><option value="A">Track A</option><option value="B">Track B</option></select>
+        <select id="fStatus" aria-label="Status"><option value="">All statuses</option></select>
+        <span class="sp"></span>
+        <button class="btn ghost small" id="refresh" type="button">Refresh</button>
+        <a class="btn small" id="xlsx" href="/api/export">Export Excel</a>
+        <a class="btn ghost small" id="csv" href="/api/export?format=csv">Export CSV</a>
+      </div>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Reference</th><th>Submitted</th><th>Venture</th><th>Track</th><th>Stage</th><th>Lead applicant</th><th>Location</th><th>Status</th><th>Shortlist</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table><p class="empty" id="noRows" hidden>No applications match.</p></div>
+    </section>
+
+    <section id="p-short" hidden>
+      <div class="tools">
+        <p class="hint" id="shortInfo" style="margin:0"></p>
+        <span class="sp"></span>
+        <a class="btn ghost small" href="/api/export?shortlisted=1">Export shortlisted</a>
+        <button class="btn small" id="mailSel" type="button" hidden disabled>Email selected</button>
+      </div>
+      <div class="tablewrap"><table>
+        <thead><tr><th id="shortAllCell"><input type="checkbox" id="shortAll" aria-label="Select all"></th><th>Reference</th><th>Venture</th><th>Track</th><th>Lead applicant</th><th>Shortlisted</th><th>Shortlist email</th><th></th></tr></thead>
+        <tbody id="shortRows"></tbody>
+      </table><p class="empty" id="noShort" hidden>No application is on the shortlist yet. Turn on the Shortlist switch for an application in the Applications tab.</p></div>
+    </section>
+
+    <section id="p-msgs" hidden><div id="msgList"></div><p class="empty" id="noMsgs" hidden>No messages yet.</p></section>
+
+    <section id="p-users" hidden><div class="grid2">
+      <div class="tablewrap"><table><thead><tr><th>Name</th><th>Username</th><th>Email</th><th>Access</th><th></th></tr></thead><tbody id="userRows"></tbody></table></div>
+      <form class="card" id="userForm">
+        <h2>Add a team account</h2>
+        <p class="hint"><b>Full access</b>: everything, including deleting applications, managing accounts and reading the activity log. <b>Edit, no delete</b>: change status and notes, shortlist, send shortlist emails and handle helpdesk messages, but cannot delete anything or manage accounts. <b>View only</b>: see applications, download decks and export.</p>
+        <div class="field"><label for="uName">Full name</label><input type="text" id="uName" maxlength="120" required></div>
+        <div class="field"><label for="uUser">Username</label><input type="text" id="uUser" maxlength="60" autocapitalize="none" required></div>
+        <div class="field"><label for="uEmail">Email</label><input type="email" id="uEmail" maxlength="160" required><span class="hint">Password reset codes are sent to this address.</span></div>
+        <div class="field"><label for="uRole">Access</label><select id="uRole"><option value="reviewer">View only</option><option value="editor">Edit, no delete</option><option value="admin">Full access</option></select></div>
+        <div class="field"><label for="uPass">Initial password</label><input type="text" id="uPass" minlength="10" autocomplete="off" required><span class="hint">At least 10 characters. Ask them to change it after first sign-in.</span></div>
+        <p class="note bad" id="userNote" hidden></p>
+        <button class="btn" type="submit">Add account</button>
+      </form>
+    </div></section>
+
+    <section id="p-log" hidden>
+      <div class="tools">
+        <input type="search" id="logQ" placeholder="Search person, action or application" aria-label="Search the activity log">
+        <span class="sp"></span>
+        <button class="btn ghost small" id="logRefresh" type="button">Refresh</button>
+      </div>
+      <div class="tablewrap"><table>
+        <thead><tr><th>When (IST)</th><th>Who</th><th>Action</th><th>On</th><th>Details</th></tr></thead>
+        <tbody id="logRows"></tbody>
+      </table><p class="empty" id="noLog" hidden>Nothing has been recorded yet.</p></div>
+      <p class="hint" style="margin-top:10px">The newest 500 entries. Entries cannot be edited or removed from this console.</p>
+    </section>
+
+    <section id="p-me" hidden><div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(300px,440px))">
+      <form class="card" id="emailForm">
+        <h2>My email address</h2>
+        <p class="hint">Used only to send you a code if you forget your password. Current: <b id="myEmail"></b></p>
+        <div class="field"><label for="emNew">Email</label><input type="email" id="emNew" autocomplete="email" maxlength="160" required></div>
+        <div class="field"><label for="emCur">Current password</label><input type="password" id="emCur" autocomplete="current-password" required></div>
+        <p class="note" id="emNote" hidden></p>
+        <button class="btn" type="submit">Save email</button>
+      </form>
+      <form class="card" id="pwForm">
+        <h2>Change my password</h2>
+        <div class="field"><label for="pwCur">Current password</label><input type="password" id="pwCur" autocomplete="current-password" required></div>
+        <div class="field"><label for="pwNew">New password</label><input type="password" id="pwNew" autocomplete="new-password" minlength="10" required><span class="hint">At least 10 characters.</span></div>
+        <p class="note" id="pwNote" hidden></p>
+        <button class="btn" type="submit">Save password</button>
+      </form>
+    </div></section>
+  </div>
+</div>
+
+<div class="drawer" id="drawer" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dTitle" id="sheet"></div></div>
+<script type="module" src="/assets/admin.js"></script>
+</body>
+</html>

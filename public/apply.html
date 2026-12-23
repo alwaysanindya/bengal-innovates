@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Apply · Bengal Innovates</title>
+<meta name="description" content="Application form for Bengal Innovates, an IIT Kharagpur Platinum Jubilee initiative for startups and MSMEs working on AI. Available in English, Bangla and Hindi.">
+<meta name="theme-color" content="#14275E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314275E'/%3E%3Crect x='9' y='7' width='5' height='8' rx='1.5' fill='%23E3A51F'/%3E%3Crect x='9' y='17' width='5' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='18' y='7' width='5' height='18' rx='1.5' fill='%238FB0FF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/apply.css">
+</head>
+<body class="app">
+<a class="skip" href="#appForm">Skip to form</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/" data-i18n-aria="nav.home" aria-label="Back to home"><span class="name"><span><span data-i18n="brand.a">Bengal</span> <b data-i18n="brand.b">Innovates</b></span><small data-i18n="eyebrow">IIT Kharagpur Platinum Jubilee Initiative</small></span></a>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
+    <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+  </div>
+</div></header>
+
+<div class="progress" id="progress" hidden><div class="wrap"><div class="col">
+  <ol class="steps" id="steps">
+    <li class="now"><div class="bar"></div><span class="lbl" data-i18n="st1">1 Venture</span></li>
+    <li><div class="bar"></div><span class="lbl" data-i18n="st2">2 Team</span></li>
+    <li><div class="bar"></div><span class="lbl" data-i18n="st3">3 Pitch deck</span></li>
+    <li><div class="bar"></div><span class="lbl" data-i18n="st4">4 Review</span></li>
+  </ol>
+</div></div></div>
+
+<main class="form"><div class="wrap"><div class="col">
+<form id="appForm" novalidate>
+
+  <div class="panel" id="home">
+    <div class="apphero">
+      <p class="eyebrow" data-i18n="eyebrow">IIT Kharagpur Platinum Jubilee Initiative</p>
+      <h1><span data-i18n="brand.a">Bengal</span> <b data-i18n="brand.b">Innovates</b></h1>
+      <p class="tagline" data-i18n="tagline">An AI-Empowered Resurgent Bengal</p>
+      <p class="inst"><span class="school" data-i18n="inst.school">Jyoti Chatterjee School of Digital Engineering, Applied AI and ML</span><span data-i18n="inst.iit">Indian Institute of Technology Kharagpur</span><strong data-i18n="inst.gov">In collaboration with the Government of West Bengal</strong></p>
+    </div>
+    <div class="card"><p class="about" data-i18n="sub">A programme for startups and MSMEs working on AI. In its first cycle it will select up to ten ventures and back them from the IIT Kharagpur Research Park, Kolkata. Teams at any stage of work, from early prototype to pilot, can apply.</p></div>
+    <div class="twocards" style="grid-template-columns:1fr">
+      <div class="card ta"><b data-i18n="trackA">Track A</b><p data-i18n="tA.p">Five ventures working on core AI technology, from chips and infrastructure to Bangla and multilingual models, and applications such as MedTech and manufacturing.</p></div>
+    </div>
+    <div class="card">
+      <p class="label" data-i18n="gets.k">What you get</p>
+      <ul class="ticks">
+        <li data-i18n="get1">Seed and incubation support</li>
+        <li data-i18n="get2">Help with fundraising and access to investors</li>
+        <li data-i18n="get3">Mentorship from Silicon Valley and global technology leaders</li>
+        <li data-i18n="get4">Support from the Government of West Bengal, including pilots with departments</li>
+        <li data-i18n="get5">A global unveiling at NABC 2027, California, on 2 July 2027</li>
+      </ul>
+    </div>
+    <dl class="twocards due2" style="grid-template-columns:1fr">
+      <div class="card"><dt data-i18n="closesA">Last date to apply</dt><dd data-i18n="dateA">31 January 2027</dd></div>
+    </dl>
+    <p class="note info" data-i18n="ap.lede">About ten minutes. Fields marked optional can be left blank.</p>
+    <p class="credit" data-i18n="foot.line">Jyoti Chatterjee School of Digital Engineering, Applied AI and ML, IIT Kharagpur · IIT Kharagpur Research Park, Kolkata · In collaboration with the Government of West Bengal</p>
+  </div>
+
+  <div class="panel" data-step="0" hidden>
+    <h2 data-i18n="s1.h">Your startup or MSME</h2>
+    <div class="field" data-f="startupName"><label for="startupName" data-i18n="f.name">Startup or MSME name</label>
+      <input type="text" id="startupName" autocomplete="organization" maxlength="160" data-i18n-ph="f.name.ph" placeholder="e.g. Kalpa Silicon"></div>
+
+    <div class="field" data-f="entity"><span class="q" id="entityQ" data-i18n="f.entity">Category of entity</span>
+      <div class="pills" role="radiogroup" aria-labelledby="entityQ">
+        <label class="pill"><input type="radio" name="entity" value="Private Limited"><span data-i18n="e.pvt">Private Limited</span></label>
+        <label class="pill"><input type="radio" name="entity" value="LLP"><span data-i18n="e.llp">LLP</span></label>
+        <label class="pill"><input type="radio" name="entity" value="Partnership"><span data-i18n="e.part">Partnership</span></label>
+        <label class="pill"><input type="radio" name="entity" value="Proprietorship"><span data-i18n="e.prop">Proprietorship</span></label>
+        <label class="pill"><input type="radio" name="entity" value="Not yet incorporated"><span data-i18n="e.none">Not yet incorporated</span></label>
+      </div>
+    <div class="row2 inner" id="incBlock" hidden>
+      <div class="sub"><label for="cin"><span data-i18n="f.cin">CIN, LLPIN or Udyam number</span> <span class="opt" data-i18n="opt">optional</span></label>
+        <input type="text" id="cin" maxlength="40" placeholder="U72900WB2026PTC000000" autocapitalize="characters"></div>
+      <div class="sub"><label for="incDate"><span data-i18n="f.inc">Date of incorporation</span> <span class="opt" data-i18n="opt">optional</span></label>
+        <input type="date" id="incDate"></div>
+    </div></div>
+
+    <div class="field" data-f="wb"><span class="q" id="wbQ" data-i18n="f.wb">Residency in West Bengal</span>
+      <span class="hint" data-i18n="f.wb.h">Is any founder or core team member a resident of West Bengal?</span>
+      <div class="pills" role="radiogroup" aria-labelledby="wbQ">
+        <label class="pill"><input type="radio" name="wb" value="Yes"><span data-i18n="yes">Yes</span></label>
+        <label class="pill"><input type="radio" name="wb" value="No"><span data-i18n="no">No</span></label>
+      </div></div>
+
+    <div class="field"><div class="sub" data-f="track"><span class="q" id="trackQ" data-i18n="f.track">Which track are you applying to?</span>
+      <div class="choices" role="radiogroup" aria-labelledby="trackQ" style="grid-template-columns:1fr">
+        <label class="choice" id="choiceA"><input type="radio" name="track" value="Track A: IIT Kharagpur deep-tech" checked><b data-i18n="trackA">Track A</b><span data-i18n="tA.h">Deep-tech AI ventures</span><small data-i18n="tA.s">Core AI technology across the four layers of the stack</small><em><span data-i18n="closes">Closes</span> <span data-i18n="dateA">31 January 2027</span></em></label>
+      </div></div>
+    <div class="sub inner" id="layerBlock" data-f="layer" hidden><span class="q" id="layerQ" data-i18n="f.layer">Where in the AI stack does your venture sit?</span>
+      <div class="stack" role="radiogroup" aria-labelledby="layerQ">
+        <label class="layer"><input type="radio" name="layer" value="AI applications"><span data-i18n="layer4">AI applications</span><em data-i18n="layer4d">MedTech, industry, agentic workflows</em></label>
+        <label class="layer"><input type="radio" name="layer" value="AI models"><span data-i18n="layer3">AI models</span><em data-i18n="layer3d">Bangla, multilingual, domain models</em></label>
+        <label class="layer"><input type="radio" name="layer" value="AI infrastructure"><span data-i18n="layer2">AI infrastructure</span><em data-i18n="layer2d">Inference, data centres, edge</em></label>
+        <label class="layer"><input type="radio" name="layer" value="AI chips and EDA"><span data-i18n="layer1">AI chips and EDA</span><em data-i18n="layer1d">Low-power inference, chip design</em></label>
+      </div></div></div>
+
+    <div class="field" data-f="stage"><label for="stage" data-i18n="f.stage">Stage of work</label>
+      <select id="stage">
+        <option value="" data-i18n="select">Select</option>
+        <option value="Idea with early work" data-i18n="sg1">Idea with early work</option>
+        <option value="Proof of concept" data-i18n="sg2">Proof of concept</option>
+        <option value="Working prototype" data-i18n="sg3">Working prototype</option>
+        <option value="Pilot with users" data-i18n="sg4">Pilot with users</option>
+        <option value="Early revenue" data-i18n="sg5">Early revenue</option>
+      </select></div>
+
+    <div class="field" data-f="city"><label for="city" data-i18n="f.city">Current location</label>
+      <input type="text" id="city" maxlength="120" data-i18n-ph="f.city.ph" placeholder="City and country, e.g. Kolkata, India"></div>
+
+    <div class="field"><label for="website"><span data-i18n="f.web">Website or repository</span> <span class="opt" data-i18n="opt">optional</span></label>
+      <input type="url" id="website" inputmode="url" maxlength="300" placeholder="https://"></div>
+  </div>
+
+  <div class="panel" data-step="1" hidden>
+    <h2 data-i18n="s2.h">Your team</h2>
+    <p class="lede" data-i18n="s2.l">The lead applicant is the person we will write to.</p>
+    <div class="field"><div class="sub" data-f="leadName"><label for="leadName" data-i18n="f.lead">Lead applicant</label>
+      <input type="text" id="leadName" autocomplete="name" maxlength="120" data-i18n-ph="fullname" placeholder="Full name"></div>
+    <div class="row2 inner">
+      <div class="sub" data-f="leadEmail"><label for="leadEmail" data-i18n="f.email">Email</label>
+        <input type="email" id="leadEmail" autocomplete="email" inputmode="email" maxlength="160"></div>
+      <div class="sub" data-f="leadPhone"><label for="leadPhone" data-i18n="f.phone">Phone number</label>
+        <input type="tel" id="leadPhone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="+91"></div>
+    </div>
+    <div class="sub"><label for="leadLinkedin"><span data-i18n="f.li">LinkedIn profile</span> <span class="opt" data-i18n="opt">optional</span></label>
+      <input type="url" id="leadLinkedin" inputmode="url" maxlength="300" placeholder="https://"></div></div>
+
+    <div class="field"><span class="q"><span data-i18n="f.members">Core team members</span> <span class="opt" data-i18n="opt">optional</span></span>
+      <span class="hint" data-i18n="f.members.h">Add each core member and say whether they are full time or part time.</span>
+      <div id="members"></div>
+      <div><button type="button" class="link" id="addMember" data-i18n="m.add">+ Add another member</button></div>
+    </div>
+
+    <div class="field"><span class="q" id="iitQ"><span data-i18n="f.iit">Is any key member from IIT Kharagpur?</span> <span class="opt" data-i18n="opt">optional</span></span>
+      <div class="pills" role="radiogroup" aria-labelledby="iitQ">
+        <label class="pill"><input type="radio" name="iit" value="Yes, student"><span data-i18n="i.stu">Student</span></label>
+        <label class="pill"><input type="radio" name="iit" value="Yes, alumnus"><span data-i18n="i.alum">Alumnus or alumna</span></label>
+        <label class="pill"><input type="radio" name="iit" value="Yes, faculty or staff"><span data-i18n="i.fac">Faculty or staff</span></label>
+        <label class="pill"><input type="radio" name="iit" value="No"><span data-i18n="no">No</span></label>
+      </div></div>
+    <div class="field"><label for="otherInst"><span data-i18n="f.other">Other institution the team is linked to</span> <span class="opt" data-i18n="opt">optional</span></label>
+      <input type="text" id="otherInst" maxlength="160" data-i18n-ph="f.other.ph" placeholder="e.g. Jadavpur University"></div>
+  </div>
+
+  <div class="panel" data-step="2" hidden>
+    <h2 data-i18n="s3.h">Kolkata and your pitch deck</h2>
+    <div class="field" data-f="reloc"><span class="q" id="relocQ" data-i18n="f.reloc">Are you willing to relocate to Kolkata for the incubation year?</span>
+      <div class="pills" role="radiogroup" aria-labelledby="relocQ">
+        <label class="pill"><input type="radio" name="reloc" value="Yes"><span data-i18n="yes">Yes</span></label>
+        <label class="pill"><input type="radio" name="reloc" value="Yes, part of the team"><span data-i18n="r.part">Yes, part of the team</span></label>
+        <label class="pill"><input type="radio" name="reloc" value="Not sure yet"><span data-i18n="r.ns">Not sure yet</span></label>
+      </div>
+    <div class="sub inner" id="seatsBlock" hidden><span class="q" id="seatsQ"><span data-i18n="f.seats">How many people will need a seat at the IIT Kharagpur Research Park?</span> <span class="opt" data-i18n="opt">optional</span></span>
+      <div class="pills" role="radiogroup" aria-labelledby="seatsQ">
+        <label class="pill"><input type="radio" name="seats" value="1"><span data-i18n="n1">1</span></label>
+        <label class="pill"><input type="radio" name="seats" value="2"><span data-i18n="n2">2</span></label>
+        <label class="pill"><input type="radio" name="seats" value="3"><span data-i18n="n3">3</span></label>
+        <label class="pill"><input type="radio" name="seats" value="More than 3"><span data-i18n="n3p">More than 3</span></label>
+      </div></div></div>
+
+    <div class="field" data-f="deck"><span class="q" data-i18n="f.deck">Upload your pitch deck</span>
+      <div class="drop">
+        <span class="hint" data-i18n="f.deck.h">PDF or PPTX, up to 12 slides and 15 MB. The deck should cover:</span>
+        <ul>
+          <li data-i18n="d1">Problem statement</li><li data-i18n="d2">Team</li><li data-i18n="d3">Technology and research work</li>
+          <li data-i18n="d4">Market and plan</li><li data-i18n="d5">Competitive landscape</li><li data-i18n="d6">Entity and funding</li>
+        </ul>
+        <div class="file">
+          <button type="button" class="btn ghost small" id="pickDeck" data-i18n="deck.pick">Choose file</button>
+          <span id="deckName" role="status" data-i18n="deck.none">No file chosen</span>
+          <input type="file" id="deck" accept=".pdf,.ppt,.pptx,application/pdf" hidden>
+        </div>
+        <div class="meter" id="deckMeter" hidden><i></i></div>
+      </div></div>
+
+    <div class="field"><label for="heard"><span data-i18n="f.heard">How did you hear about Bengal Innovates?</span> <span class="opt" data-i18n="opt">optional</span></label>
+      <input type="text" id="heard" maxlength="200"></div>
+
+    <div class="field" data-f="declaration">
+      <label class="check" for="decl"><input type="checkbox" id="decl"><span data-i18n="f.decl">The information given here is true, and the team will operate from the IIT Kharagpur Research Park if selected.</span></label>
+    </div>
+    <div class="hp" aria-hidden="true"><label>Company URL<input type="text" id="hp" tabindex="-1" autocomplete="off"></label></div>
+  </div>
+
+  <div class="panel" data-step="3" hidden>
+    <h2 data-i18n="s4.h">Review and submit</h2>
+    <p class="lede" data-i18n="s4.l">Check your answers. You can go back to change anything.</p>
+    <div class="review" id="review"></div>
+    <p class="otpnote"><span data-i18n="rv.otpnote">When you submit, we will email a 6-digit code to verify this address:</span> <b id="rvEmail"></b></p>
+  </div>
+
+  <div class="panel" id="otpPanel" hidden>
+    <div class="card otp" data-f="otp">
+      <div class="badge" aria-hidden="true">@</div>
+      <h2 data-i18n="otp.h" tabindex="-1" id="otpTitle">Verify your email</h2>
+      <p><span data-i18n="otp.p">We have sent a 6-digit code to</span> <b id="otpEmail"></b></p>
+      <p class="hint" data-i18n="otp.p2">Enter the code to submit your application. It is valid for 10 minutes.</p>
+      <label class="sr" for="otpCode" data-i18n="otp.label">Verification code</label>
+      <input type="text" id="otpCode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="6" placeholder="000000">
+      <p class="otplinks"><button type="button" class="link" id="otpResend" data-i18n="otp.resend">Resend code</button><button type="button" class="link" id="otpChange" data-i18n="otp.change">Change email</button></p>
+      <p class="note ok" id="otpInfo" role="status" hidden></p>
+    </div>
+  </div>
+
+  <div class="panel" id="donePanel" hidden><div class="card done">
+    <div class="donetop">
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2 data-i18n="dn.h" tabindex="-1" id="doneTitle">Application received</h2>
+      <p data-i18n="dn.p">Thank you. Your application to Bengal Innovates has been submitted. Please keep this reference number for any correspondence.</p>
+    </div>
+    <div class="refbox"><small data-i18n="dn.ref">Reference number</small><b id="refNo"></b><button type="button" class="btn ghost small" id="copyRef" data-i18n="dn.copy">Copy</button></div>
+    <dl class="rows" id="doneRows"></dl>
+    <p class="note" id="doneMail"></p>
+    <a class="btn ghost" href="/" data-i18n="nav.home">Back to home</a>
+  </div></div>
+
+  <p class="note bad" id="formNote" role="alert" hidden></p>
+  <p class="saved" id="savedNote" data-i18n="ap.saved" hidden>Your answers are saved on this device until you submit.</p>
+</form>
+</div></div></main>
+
+<div class="actionbar" id="navrow"><div class="wrap"><div class="col">
+  <button type="button" class="btn ghost" id="back" data-i18n="back" hidden>Back</button>
+  <button type="button" class="btn" id="next" data-i18n="start">Start application</button>
+</div></div></div>
+<script type="module" src="/assets/apply.js"></script>
+</body>
+</html>
