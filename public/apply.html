@@ -98,7 +98,7 @@
         <label class="layer"><input type="radio" name="layer" value="AI models"><span data-i18n="layer3">AI models</span><em data-i18n="layer3d">Bangla, multilingual, domain models</em></label>
         <label class="layer"><input type="radio" name="layer" value="AI infrastructure"><span data-i18n="layer2">AI infrastructure</span><em data-i18n="layer2d">Inference, data centres, edge</em></label>
         <label class="layer"><input type="radio" name="layer" value="AI chips and EDA"><span data-i18n="layer1">AI chips and EDA</span><em data-i18n="layer1d">Low-power inference, chip design</em></label>
-        <label class="layer"><input type="radio" name="layer" value="AI-based medical imaging platforms"><span data-i18n="layer5">AI-based medical imaging platforms</span><em data-i18n="layer5d">MRI, X-ray, CT, ultrasound</em></label>
+        <label class="layer"><input type="radio" name="layer" value="MedTech"><span data-i18n="layer5">MedTech</span><em data-i18n="layer5d">Diagnostic imaging (MRI and DSS), surgical robotics, drug discovery and biotech</em></label>
       </div></div></div>
 
     <div class="field" data-f="stage"><label for="stage" data-i18n="f.stage">Stage of work</label>
@@ -167,7 +167,7 @@
 
     <div class="field" data-f="deck"><span class="q" data-i18n="f.deck">Upload your pitch deck</span>
       <div class="drop">
-        <span class="hint" data-i18n="f.deck.h">PDF or PPTX, up to 12 slides and 15 MB. The deck should cover:</span>
+        <span class="hint" data-i18n="f.deck.h">Only PDF files are accepted, up to 12 slides and 5 MB. The deck should cover:</span>
         <ul>
           <li data-i18n="d1">Problem statement</li><li data-i18n="d2">Team</li><li data-i18n="d3">Technology and research work</li>
           <li data-i18n="d4">Market and plan</li><li data-i18n="d5">Competitive landscape</li><li data-i18n="d6">Entity and funding</li>
@@ -175,7 +175,7 @@
         <div class="file">
           <button type="button" class="btn ghost small" id="pickDeck" data-i18n="deck.pick">Choose file</button>
           <span id="deckName" role="status" data-i18n="deck.none">No file chosen</span>
-          <input type="file" id="deck" accept=".pdf,.ppt,.pptx,application/pdf" hidden>
+          <input type="file" id="deck" accept=".pdf,application/pdf" hidden>
         </div>
         <div class="meter" id="deckMeter" hidden><i></i></div>
       </div></div>

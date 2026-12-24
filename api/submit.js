@@ -8,7 +8,7 @@ const ENTITY = ['Private Limited', 'LLP', 'Partnership', 'Proprietorship', 'Not 
 const TRACK = ['Track A: IIT Kharagpur deep-tech'];
 // Last date to apply: 31 January 2027, end of day in India.
 const CLOSES = Date.parse('2027-01-31T23:59:59+05:30');
-const LAYER = ['AI applications', 'AI models', 'AI infrastructure', 'AI chips and EDA', 'AI-based medical imaging platforms'];
+const LAYER = ['AI applications', 'AI models', 'AI infrastructure', 'AI chips and EDA', 'MedTech', 'AI-based medical imaging platforms'];
 const STAGE = ['Idea with early work', 'Proof of concept', 'Working prototype', 'Pilot with users', 'Early revenue'];
 const IIT = ['Yes, student', 'Yes, alumnus', 'Yes, faculty or staff', 'No'];
 const RELOC = ['Yes', 'Yes, part of the team', 'Not sure yet'];
@@ -70,7 +70,7 @@ export default async function handler(req, res) {
     // The deck must already be in private storage, in our folder, and within the size limit.
     const d = b.deck || {};
     const path = str(d.pathname, 300);
-    if (!/^decks\/[a-z0-9]{16,40}\/[^\/\\]+\.(pdf|ppt|pptx)$/i.test(path)) return send(res, 400, { error: 'incomplete', fields: ['deck'] });
+    if (!/^decks\/[a-z0-9]{16,40}\/[^\/\\]+\.pdf$/i.test(path)) return send(res, 400, { error: 'incomplete', fields: ['deck'] });
     let meta;
     try { meta = await headBlob(path); } catch { return send(res, 400, { error: 'incomplete', fields: ['deck'] }); }
     if (meta.size > MAX_DECK_BYTES) return send(res, 400, { error: 'incomplete', fields: ['deck'] });

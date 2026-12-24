@@ -3,7 +3,7 @@ import { put, get, list, del, head } from '@vercel/blob';
 import crypto from 'node:crypto';
 
 const ACCESS = 'private';
-export const MAX_DECK_BYTES = 15 * 1024 * 1024;
+export const MAX_DECK_BYTES = 5 * 1024 * 1024;
 export const STATUSES = ['New', 'Under review', 'Shortlisted', 'Selected', 'Not selected'];
 export const DEADLINES = {
   A: Date.parse('2027-01-15T23:59:59+05:30'),

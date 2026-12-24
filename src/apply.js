@@ -33,7 +33,7 @@ const panels = [...form.querySelectorAll('.panel[data-step]')];
 const stepEls = [...$('steps').children];
 const KEY = 'bi-application-draft';
 const DEADLINE = { A: Date.parse('2027-01-31T23:59:59+05:30') };
-const MAX = 15 * 1024 * 1024;
+const MAX = 5 * 1024 * 1024;
 const TEXT = ['startupName', 'cin', 'incDate', 'stage', 'city', 'website', 'leadName', 'leadEmail', 'leadPhone', 'leadLinkedin', 'otherInst', 'heard'];
 const RADIO = ['entity', 'wb', 'track', 'layer', 'iit', 'reloc', 'seats'];
 const STEP_OF = { startupName: 0, entity: 0, wb: 0, track: 0, layer: 0, challenge: 0, stage: 0, city: 0, leadName: 1, leadEmail: 1, leadPhone: 1, reloc: 2, deck: 2, declaration: 2 };
@@ -138,7 +138,7 @@ $('deck').addEventListener('change', async function () {
   const f = this.files && this.files[0]; this.value = '';
   if (!f) return;
   clear('deck');
-  const ext = (f.name.match(/\.(pdf|pptx?)$/i) || [])[1];
+  const ext = (f.name.match(/\.(pdf)$/i) || [])[1];
   if (!ext) return mark('deck', 'deck.type');
   if (f.size > MAX) return mark('deck', 'deck.size');
   const type = { pdf: 'application/pdf', ppt: 'application/vnd.ms-powerpoint', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' }[ext.toLowerCase()];

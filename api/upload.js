@@ -3,7 +3,7 @@
 import { handleUpload } from '@vercel/blob/client';
 import { send, body, sameOrigin, MAX_DECK_BYTES } from './_lib.js';
 
-const OK_PATH = /^decks\/[a-z0-9]{16,40}\/[^\/\\]{1,120}\.(pdf|ppt|pptx)$/i;
+const OK_PATH = /^decks\/[a-z0-9]{16,40}\/[^\/\\]{1,120}\.pdf$/i;
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return send(res, 405, { error: 'Method not allowed' });
@@ -17,8 +17,6 @@ export default async function handler(req, res) {
         return {
           allowedContentTypes: [
             'application/pdf',
-            'application/vnd.ms-powerpoint',
-            'application/vnd.openxmlformats-officedocument.presentationml.presentation',
           ],
           maximumSizeInBytes: MAX_DECK_BYTES,
           addRandomSuffix: false,
